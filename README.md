@@ -1,48 +1,48 @@
 📊 Plotly Visualizations Repository
 
-This repository contains a collection of Plotly visualizations implemented in Jupyter Notebooks. The goal of this repo is to explore data visualization techniques using Plotly Express and Plotly Graph Objects for interactive and insightful charts.
+This repository contains a collection of interactive data visualizations created using Plotly in Jupyter Notebooks. The goal of this project is to explore different visualization techniques and make data analysis more engaging and insightful.
 
 📂 Contents
 
-The repository includes examples of different plots:
+The repository includes examples of:
 
-Bar Plot
+📦 Bar Plot
 
-Box Plot
+📦 Box Plot
 
-Bullet Chart
+🎯 Bullet Chart
 
-Density Contour
+🔲 Density Contour
 
-Density Heatmap
+🔥 Density Heatmap
 
-Facet Scatter Plot
+📊 Facet Scatter Plot
 
-Funnel Plot
+🔽 Funnel Plot
 
-Histogram
+📉 Histogram
 
-Line Plot
+📈 Line Plot
 
-Marginals Plot
+📑 Marginals Plot
 
-Parallel Coordinates Plot
+🔗 Parallel Coordinates Plot
 
-Pie Chart
+🥧 Pie Chart
 
-Scatter Matrix
+🔲 Scatter Matrix
 
-Scatter Plot
+⚫ Scatter Plot
 
-Subplots
+🪟 Subplots
 
-Sunburst Chart
+🌞 Sunburst Chart
 
-Treemap
+🌳 Treemap
 
-Violin Plot
+🎻 Violin Plot
 
-Waterfall Chart
+💧 Waterfall Chart
 
 ⚙️ Tech Stack
 
@@ -52,7 +52,7 @@ Jupyter Notebook 📒
 
 Plotly (Express & Graph Objects) 📊
 
-Pandas & Seaborn (for datasets and preprocessing)
+Pandas & Seaborn (for data handling and datasets)
 
 🚀 How to Use
 
