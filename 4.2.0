@@ -1,0 +1,187 @@
+3 channel Terms of Service accepted
+Channels:
+ - defaults
+Platform: win-64
+Collecting package metadata (repodata.json): - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / done
+Solving environment: \ | / - done
+
+## Package Plan ##
+
+  environment location: C:\Users\Laptop Valley\miniconda3\envs\numpy
+
+  added / updated specs:
+    - nbformat
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    attrs-24.3.0               |  py311haa95532_0         176 KB
+    jsonschema-4.25.0          |  py311haa95532_0         235 KB
+    jsonschema-specifications-2023.7.1|  py311haa95532_0          16 KB
+    nbformat-5.10.4            |  py311haa95532_0         189 KB
+    python-fastjsonschema-2.20.0|  py311haa95532_0         263 KB
+    referencing-0.30.2         |  py311haa95532_0          78 KB
+    rpds-py-0.22.3             |  py311h636fa0f_0         249 KB
+    ------------------------------------------------------------
+                                           Total:         1.2 MB
+
+The following NEW packages will be INSTALLED:
+
+  attrs              pkgs/main/win-64::attrs-24.3.0-py311haa95532_0 
+  jsonschema         pkgs/main/win-64::jsonschema-4.25.0-py311haa95532_0 
+  jsonschema-specif~ pkgs/main/win-64::jsonschema-specifications-2023.7.1-py311haa95532_0 
+  nbformat           pkgs/main/win-64::nbformat-5.10.4-py311haa95532_0 
+  python-fastjsonsc~ pkgs/main/win-64::python-fastjsonschema-2.20.0-py311haa95532_0 
+  referencing        pkgs/main/win-64::referencing-0.30.2-py311haa95532_0 
+  rpds-py            pkgs/main/win-64::rpds-py-0.22.3-py311h636fa0f_0 
+
+
+Proceed ([y]/n)? 
+
+Downloading and Extracting Packages: ...working...python-fastjsonschem | 263 KB    |            |   0% 
+rpds-py-0.22.3       | 249 KB    |            |   0% [A
+
+jsonschema-4.25.0    | 235 KB    |            |   0% [A[A
+
+
+nbformat-5.10.4      | 189 KB    |            |   0% [A[A[A
+
+
+
+attrs-24.3.0         | 176 KB    |            |   0% [A[A[A[A
+
+
+
+
+referencing-0.30.2   | 78 KB     |            |   0% [A[A[A[A[A
+
+
+
+
+
+jsonschema-specifica | 16 KB     |            |   0% [A[A[A[A[A[Apython-fastjsonschem | 263 KB    | 6          |   6% python-fastjsonschem | 263 KB    | ##4        |  24% python-fastjsonschem | 263 KB    | ####8      |  49% python-fastjsonschem | 263 KB    | #######2   |  73% 
+rpds-py-0.22.3       | 249 KB    | 6          |   6% [Apython-fastjsonschem | 263 KB    | #########1 |  91% 
+rpds-py-0.22.3       | 249 KB    | ##5        |  26% [Apython-fastjsonschem | 263 KB    | ########## | 100% 
+rpds-py-0.22.3       | 249 KB    | #####1     |  51% [A
+
+
+
+
+referencing-0.30.2   | 78 KB     | ##         |  21% [A[A[A[A[A
+rpds-py-0.22.3       | 249 KB    | #######7   |  77% [A
+
+
+
+
+referencing-0.30.2   | 78 KB     | ########## | 100% [A[A[A[A[A
+rpds-py-0.22.3       | 249 KB    | ########## | 100% [A
+
+
+
+attrs-24.3.0         | 176 KB    | 9          |   9% [A[A[A[A
+
+jsonschema-4.25.0    | 235 KB    | 6          |   7% [A[Apython-fastjsonschem | 263 KB    | ########## | 100% 
+
+
+
+attrs-24.3.0         | 176 KB    | ###6       |  36% [A[A[A[A
+
+
+
+
+
+jsonschema-specifica | 16 KB     | #########9 | 100% [A[A[A[A[A[A
+
+
+
+
+
+jsonschema-specifica | 16 KB     | ########## | 100% [A[A[A[A[A[A
+
+jsonschema-4.25.0    | 235 KB    | ##7        |  27% [A[A
+rpds-py-0.22.3       | 249 KB    | ########## | 100% [A
+rpds-py-0.22.3       | 249 KB    | ########## | 100% [A
+
+
+
+attrs-24.3.0         | 176 KB    | #######2   |  73% [A[A[A[A
+
+jsonschema-4.25.0    | 235 KB    | #####4     |  54% [A[A
+
+
+
+attrs-24.3.0         | 176 KB    | ########## | 100% [A[A[A[A
+
+jsonschema-4.25.0    | 235 KB    | ########## | 100% [A[A
+
+
+
+
+
+jsonschema-specifica | 16 KB     | ########## | 100% [A[A[A[A[A[A
+
+
+nbformat-5.10.4      | 189 KB    | 8          |   8% [A[A[A
+
+
+
+attrs-24.3.0         | 176 KB    | ########## | 100% [A[A[A[A
+
+
+
+attrs-24.3.0         | 176 KB    | ########## | 100% [A[A[A[A
+
+
+nbformat-5.10.4      | 189 KB    | ###3       |  34% [A[A[A
+
+
+nbformat-5.10.4      | 189 KB    | ######7    |  68% [A[A[A
+
+
+nbformat-5.10.4      | 189 KB    | ########## | 100% [A[A[A
+
+jsonschema-4.25.0    | 235 KB    | ########## | 100% [A[A
+
+jsonschema-4.25.0    | 235 KB    | ########## | 100% [A[A
+
+
+
+
+referencing-0.30.2   | 78 KB     | ########## | 100% [A[A[A[A[A
+
+
+
+
+referencing-0.30.2   | 78 KB     | ########## | 100% [A[A[A[A[A
+
+
+nbformat-5.10.4      | 189 KB    | ########## | 100% [A[A[A
+
+
+nbformat-5.10.4      | 189 KB    | ########## | 100% [A[A[A                                                     
+                                                     [A
+
+                                                     [A[A
+
+
+                                                     [A[A[A
+
+
+
+                                                     [A[A[A[A
+
+
+
+
+                                                     [A[A[A[A[A
+
+
+
+
+
+                                                     [A[A[A[A[A[A done
+Preparing transaction: | done
+Verifying transaction: - \ | / - done
+Executing transaction: | / - \ | / - done
